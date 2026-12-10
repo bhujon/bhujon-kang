@@ -95,15 +95,14 @@ const projectData = {
             "en": "Joong-gu, Busan"
         },
         "images": [
-            "images/16/01.webp?v=20261210",
-            "images/16/02.webp?v=20261210",
-            "images/16/03.webp?v=20261210",
-            "images/16/04.webp?v=20261210",
-            "images/16/05.webp?v=20261210",
-            "images/16/06.webp?v=20261210",
-            "images/16/07.webp?v=20261210",
-            "images/16/08.webp?v=20261210",
-            "images/16/09.webp?v=20261210",
+            "images/16/01.webp?v=20261210b",
+            "images/16/02.webp?v=20261210b",
+            "images/16/03.webp?v=20261210b",
+            "images/16/04.webp?v=20261210b",
+            "images/16/05.webp?v=20261210b",
+            "images/16/06.webp?v=20261210b",
+            "images/16/07.webp?v=20261210b",
+            "images/16/08.webp?v=20261210b",
             "https://www.youtube.com/embed/nLExILKx1tQ",
             "https://youtu.be/V3V2meEjBtQ"
 
