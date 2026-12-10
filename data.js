@@ -95,8 +95,8 @@ const projectData = {
             "en": "Joong-gu, Busan"
         },
         "images": [
-            "images/16/01.webp?v=20261210b",
-            "images/16/02.webp?v=20261210b",
+            "images/16/01.webp?v=20261210c",
+            "images/16/02.webp?v=20261210c",
             "images/16/03.webp?v=20261210b",
             "images/16/04.webp?v=20261210b",
             "images/16/05.webp?v=20261210b",
@@ -735,7 +735,7 @@ const awardedData = {
         "year": "2025",
         "client": { "ko": "부산창조경제혁신센터", "en": "Busan Center for Creative Economy and Innovation" },
         "program": { "ko": "업무시설/전시시설", "en": "Office/Exhibition" },
-        "image": "images/16/01.webp?v=20261210"
+        "image": "images/16/01.webp?v=20261210c"
     },
     "26": {
         "title": { "ko": "여수시청 증축", "en": "Yeosu City Hall Extension" },
