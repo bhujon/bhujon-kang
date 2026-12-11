@@ -680,7 +680,7 @@ const projectData = {
         },
         "year": "2007-2010",
         "status": {
-            "ko": "완공작",
+            "ko": "완공",
             "en": "Completed"
         },
         "location": {
