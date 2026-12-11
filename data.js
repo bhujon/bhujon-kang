@@ -1014,6 +1014,13 @@ const PeopleData = {
 };
 
 const ArchiveData = {
+    "38": {
+        "title": { "ko": "개금여자중학교 다목적강당", "en": "Multipurpose Hall at Gaegeum Girls' Middle School" },
+        "year": "2026",
+        "client": { "ko": "부산광역시 서부교육지원청", "en": "Busan Western District Office of Education" },
+        "program": { "ko": "교육연구시설(다목적강당)", "en": "Education Facility (Multipurpose Hall)" },
+        "image": "proposed/38.webp"
+    },
     "37": {
         "title": { "ko": "해운대수목원 연구 및 관리시설", "en": "Research Facility for Haeundae Arboretum" },
         "year": "2026",
