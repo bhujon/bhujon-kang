@@ -218,14 +218,15 @@ const projectData = {
             "en": "GeumJeong-gu, Busan"
         },
         "images": [
-            "images/13/01.webp",
-            "images/13/02.webp",   
-            "images/13/08.webp",
-            "images/13/03.webp", 
-            "images/13/04.gif",
-            "images/13/05.webp",
-            "images/13/06.webp",   
-            "images/13/07.webp",      
+            "images/13/01.webp?v=20261212",
+            "images/13/02.webp?v=20261212",
+            "images/13/03.webp?v=20261212",
+            "images/13/09.webp?v=20261212",
+            "images/13/04.webp?v=20261212",
+            "images/13/05.gif?v=20261212",
+            "images/13/06.webp?v=20261212",
+            "images/13/07.webp?v=20261212",
+            "images/13/08.webp?v=20261212",
    
         ],
         "desc": {
@@ -784,7 +785,7 @@ const awardedData = {
         "year": "2023",
         "client": { "ko": "부산대학교", "en": "Pusan National University" },
         "program": { "ko": "교육연구시설(대학교)", "en": "Educational (University)" },
-        "image": "images/13/01.webp",
+        "image": "images/13/01.webp?v=20261212",
 
     },
     "20": {
