@@ -1017,6 +1017,13 @@ const PeopleData = {
 };
 
 const ArchiveData = {
+    "39": {
+        "title": { "ko": "온천중학교 다목적강당 및 급식실 증축", "en": "Multipurpose Hall and Cafeteria Extension at Oncheon Middle School" },
+        "year": "2026",
+        "client": { "ko": "부산광역시 동래교육지원청", "en": "Busan Dongnae District Office of Education" },
+        "program": { "ko": "교육연구시설(다목적강당, 급식실)", "en": "Education Facility" },
+        "image": "proposed/39.webp"
+    },
     "38": {
         "title": { "ko": "개금여자중학교 다목적강당", "en": "Multipurpose Hall at Gaegeum Girls' Middle School" },
         "year": "2026",
